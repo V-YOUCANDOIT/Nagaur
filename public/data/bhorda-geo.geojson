@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "name": "Bhorda Village Booth #8 — 141 Ahore, Jalore (Rajasthan, PIN 307029)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "boundary", "name": "Bhorda (भोरड़ा) Booth #8 Survey Area" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.7506, 25.6731],
+          [72.7574, 25.6731],
+          [72.7576, 25.6790],
+          [72.7508, 25.6790],
+          [72.7506, 25.6731]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "sector": "North", "name": "Northern Vas Cluster (Sections 1–5)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.7511, 25.6768],
+          [72.7568, 25.6768],
+          [72.7568, 25.6786],
+          [72.7511, 25.6786],
+          [72.7511, 25.6768]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "sector": "Central", "name": "School & Main Road Cluster (Sections 6–9, 14)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.7511, 25.6752],
+          [72.7570, 25.6752],
+          [72.7570, 25.6768],
+          [72.7511, 25.6768],
+          [72.7511, 25.6752]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "sector": "South", "name": "South Vas Cluster (Sections 10–13)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.7511, 25.6735],
+          [72.7568, 25.6735],
+          [72.7568, 25.6752],
+          [72.7511, 25.6752],
+          [72.7511, 25.6735]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road", "name": "Neelkanth Road / Bhadrajun Link" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[72.7510, 25.6764], [72.7540, 25.6763], [72.7569, 25.6756]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road", "name": "Aam Rasta / Medawali Gali Axis" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[72.7534, 25.6732], [72.7535, 25.6761], [72.7538, 25.6789]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Govt Sr. Sec. School (Booth #8 Polling Station)" },
+      "geometry": { "type": "Point", "coordinates": [72.7540, 25.6764] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Pravesh Dwar (Entry Gate)" },
+      "geometry": { "type": "Point", "coordinates": [72.7556, 25.6766] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Aam Chauraha" },
+      "geometry": { "type": "Point", "coordinates": [72.7530, 25.6761] }
+    }
+  ]
+}

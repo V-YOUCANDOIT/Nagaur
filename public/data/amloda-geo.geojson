@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "name": "Amloda Village — Nagaur District (Rajasthan)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "boundary", "name": "Amloda Gram Panchayat Boundary" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [73.7324, 27.1912],
+          [73.7458, 27.1910],
+          [73.7462, 27.2044],
+          [73.7328, 27.2045],
+          [73.7324, 27.1912]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "sector": "North", "name": "SK-01 North School Shakti Kendra (Wards 1–4)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [73.7330, 27.2004],
+          [73.7454, 27.2004],
+          [73.7454, 27.2040],
+          [73.7332, 27.2040],
+          [73.7330, 27.2004]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "sector": "Central", "name": "SK-02 Central Chaupal Shakti Kendra (Wards 5–8)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [73.7330, 27.1956],
+          [73.7454, 27.1956],
+          [73.7454, 27.2000],
+          [73.7330, 27.2000],
+          [73.7330, 27.1956]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector", "sector": "South", "name": "SK-03 South Canal Shakti Kendra (Wards 9–12)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [73.7330, 27.1916],
+          [73.7454, 27.1916],
+          [73.7454, 27.1952],
+          [73.7330, 27.1952],
+          [73.7330, 27.1916]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road", "name": "Nagaur Link Road (N–S)" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[73.7390, 27.1910], [73.7392, 27.1980], [73.7390, 27.2045]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road", "name": "Panchayat Bazar Road (E–W)" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[73.7326, 27.1980], [73.7460, 27.1978]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "canal", "name": "Amloda Irrigation Canal (नहर)" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[73.7324, 27.1942], [73.7365, 27.1946], [73.7418, 27.1939], [73.7460, 27.1943]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Banyan Chaupal & Sabha Square" },
+      "geometry": { "type": "Point", "coordinates": [73.7372, 27.1983] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Gram Panchayat Bhavan" },
+      "geometry": { "type": "Point", "coordinates": [73.7402, 27.1985] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "5,000L RO Clean Water Plant" },
+      "geometry": { "type": "Point", "coordinates": [73.7426, 27.1967] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Govt Senior Secondary School" },
+      "geometry": { "type": "Point", "coordinates": [73.7360, 27.2028] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "landmark", "name": "Health Sub-Center" },
+      "geometry": { "type": "Point", "coordinates": [73.7421, 27.2024] }
+    }
+  ]
+}
