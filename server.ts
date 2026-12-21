@@ -83,10 +83,10 @@ const uploadEciPdf = multer({
 
 // Initialize database
 initDatabase();
-seedDatabase();
-seedPmsDatabase();
-seedGeoAndLeads();
-seedBhordaBooth();
+//seedDatabase();
+//seedPmsDatabase();
+//seedGeoAndLeads();
+//seedBhordaBooth();
 
 async function startServer() {
   const app = express();
