@@ -83,7 +83,7 @@ const uploadEciPdf = multer({
 
 // Initialize database
 initDatabase();
-//seedDatabase();
+seedDatabase();
 //seedPmsDatabase();
 //seedGeoAndLeads();
 //seedBhordaBooth();
